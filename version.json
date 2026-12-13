@@ -1,0 +1,18 @@
+{
+  "publicado": "2026-12-13T16:52:18.847Z",
+  "web": {
+    "version": 6,
+    "archivo": "web/web-6.zip",
+    "sha256": "c17e4992cfc0ac2f6765fd47d1106ce31ee08e21bcc64fb345c2bbe1f169317c",
+    "tamano": 1083690,
+    "apkMinimo": 5
+  },
+  "apk": {
+    "versionCode": 5,
+    "versionName": "1.5",
+    "archivo": "apk/Rumbo-5.apk",
+    "sha256": "4b6f20125a8a0be63c856d3001e5a5ea7ad25d1f008d9a06812f22c401b5beab",
+    "tamano": 5862355,
+    "notas": "Arreglo: en Android la app no arrancaba (faltaba el conector de Capacitor). Ya carga completa."
+  }
+}
