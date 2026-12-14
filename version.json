@@ -1,0 +1,18 @@
+{
+  "publicado": "2026-12-14T05:28:41.326Z",
+  "web": {
+    "version": 7,
+    "archivo": "web/web-7.zip",
+    "sha256": "96a258dca18d0ab0a9901112b6f1d4451a955e02bf916d17cf26070faaa102c7",
+    "tamano": 1095582,
+    "apkMinimo": 6
+  },
+  "apk": {
+    "versionCode": 6,
+    "versionName": "1.6",
+    "archivo": "apk/Rumbo-6.apk",
+    "sha256": "bd6d3acbd32076c05900f816f62341c49c95dbcb1925edda11774c442aca47f7",
+    "tamano": 5884351,
+    "notas": "Reconexión automática del OBD2, mapa de Veracruz sin internet, voz sin trabarse, widgets más grandes y música al subirte al auto."
+  }
+}
